@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there! I'm Adrian Kanderski 👋
 
-<!--
-**akanderski/akanderski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Senior Full-Stack Developer
 
-Here are some ideas to get you started:
+I am a Senior Full-Stack Engineer with **19 years of experience** specializing in transforming complex legacy applications into high-performance, modern enterprise systems. My expertise lies in bridging the gap between stable PHP/Yii backends and modern, reactive Vue.js frontends.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Technical Toolkit
+
+| Category | Technologies |
+| --- | --- |
+| **Backend** | PHP (19 yrs), Yii 2 / Yii (10/13 yrs), Zend Framework, Node.js |
+| **Frontend** | Vue 3/2 (7 yrs), JavaScript, TailwindCSS, Astro, Vuetify, HTML5/CSS3 |
+| **Databases** | MySQL, MariaDB, PostgreSQL, InfluxDB, VictoriaMetrics |
+| **DevOps & Infra** | Docker, DDEV, Git, Linux, Grafana, CI/CD |
+| **API & Testing** | REST, GraphQL, PHPUnit, Selenium, Codeception |
+
+---
+
+### 🧪 Beyond the Code
+
+When I’m not architecting systems, I’m usually exploring the intersection of software and hardware:
+
+* 🤖 **AI & Automation:** Experimenting with LLMs and AI-driven coding workflows.
+* 🏠 **Home Labs:** Enthusiast of self-hosting and advanced home automation.
+* 🏎️ **Hobbies:** 3D printing, simracing, mountain biking, and football.
+
+---

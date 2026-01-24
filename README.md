@@ -2,7 +2,7 @@
 
 ### Senior Full-Stack Developer
 
-I am a Senior Full-Stack Engineer with **19 years of experience** specializing in transforming complex legacy applications into high-performance, modern enterprise systems. My expertise lies in bridging the gap between stable PHP/Yii backends and modern, reactive Vue.js frontends.
+I am a Senior Full-Stack Developer with **19 years of experience** in designing and developing scalable web systems. I specialize in architecting complex business logic from scratch and effectively modernizing large-scale legacy systems.
 
 ### Technical Toolkit
 
